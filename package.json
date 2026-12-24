@@ -36,7 +36,7 @@
     "@prisma/client": "^6.8.2",
     "@willsoto/nestjs-prometheus": "^6.0.2",
     "async-mutex": "^0.5.0",
-    "axios": "^1.14.0",
+    "axios": "^1.23.0",
     "axios-better-stacktrace": "^2.1.7",
     "bytes-iec": "^3.1.1",
     "cache-manager": "^7.2.0",
